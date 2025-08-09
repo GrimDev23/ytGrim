@@ -1,0 +1,31 @@
+# Build directories
+build/
+out/
+
+# Visual Studio / MSVC
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.tlog/
+*.log
+*.cache/
+*.vcxproj*
+Debug/
+Release/
+x64/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Testing/
+Makefile
+compile_commands.json
+install_manifest.txt
+
+# OS
+Thumbs.db
+.DS_Store
+
+
